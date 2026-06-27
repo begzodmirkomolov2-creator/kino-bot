@@ -1,0 +1,6 @@
+{
+  "name": "Cinema Bot Manager",
+  "description": "Unified administration dashboard and client mini-app suite for Telegram Movie Bots, featuring video, subscription, and broadcast managers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
